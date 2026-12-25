@@ -22,7 +22,7 @@
     "not op_mini all"
   ],
   "dependencies": {
-    "axios": "^0.18.0",
+    "axios": "^0.36.0",
     "body-parser": "^1.18.3",
     "browserslist": "^4.6.6",
     "caniuse-lite": "^1.0.30000984",
